@@ -14,12 +14,14 @@ import {
     createRasterLayerState,
 } from '@mapconductor/js-sdk-core';
 import { RasterLayer } from '@mapconductor/js-sdk-react';
-import { KMLDefaults } from './KMLDefaults';
-import { KMLTileRenderer } from './KMLTileRenderer';
-import { KMLLayerState } from './KMLLayerState';
-import { KMLFeatureState } from './KMLFeatureState';
-import type { KMLFeatureData } from './KMLFeature';
-import type { KMLFeatureFingerPrint } from './KMLFeatureState';
+import {
+    KMLDefaults,
+    KMLTileRenderer,
+    KMLLayerState,
+    KMLFeatureState,
+    type KMLFeatureData,
+    type KMLFeatureFingerPrint,
+} from '@mapconductor/js-kml';
 
 // ─── Context ──────────────────────────────────────────────────────────────────
 
