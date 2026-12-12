@@ -7,35 +7,35 @@ export {
     colorGreen,
     colorBlue,
     argbToCss,
-} from './KMLDefaults';
+} from '@mapconductor/js-kml';
 
-export type { LonLat, KMLGeometry } from './KMLGeometry';
+export type { LonLat, KMLGeometry } from '@mapconductor/js-kml';
 
-export type { KMLFeatureData } from './KMLFeature';
-export { createKMLFeature } from './KMLFeature';
+export type { KMLFeatureData } from '@mapconductor/js-kml';
+export { createKMLFeature } from '@mapconductor/js-kml';
 
-export type { KMLDocument, KMLNetworkLink } from './KMLDocument';
+export type { KMLDocument, KMLNetworkLink } from '@mapconductor/js-kml';
 
 export {
     KMLFeatureState,
     type KMLFeatureFingerPrint,
-} from './KMLFeatureState';
+} from '@mapconductor/js-kml';
 
-export { KMLLayerState } from './KMLLayerState';
+export { KMLLayerState } from '@mapconductor/js-kml';
 
 export {
     KMLTileRenderer,
     type KMLHitTestResult,
     type KMLLayerStyle,
-} from './KMLTileRenderer';
+} from '@mapconductor/js-kml';
 
 export {
     DefaultKMLStyleProvider,
     type KMLStyleProviderInterface,
-} from './KMLStyleProviderInterface';
+} from '@mapconductor/js-kml';
 
-export { KMLParser } from './KMLParser';
-export { KMLLoader, type KMLFetchFunction } from './KMLLoader';
+export { KMLParser } from '@mapconductor/js-kml';
+export { KMLLoader, type KMLFetchFunction } from '@mapconductor/js-kml';
 
 export {
     KMLLayer,
